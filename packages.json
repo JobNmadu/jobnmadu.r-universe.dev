@@ -3,4 +3,8 @@
     "package": "Dyn4cast",
     "url": "https://github.com/JobNmadu/Dyn4cast"
   }
+   {
+    "package": "likertsuite",
+    "url": "https://github.com/JobNmadu/likertsuite"
+  }
 ]
